@@ -1,0 +1,27 @@
+# Dependensi & hasil build
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Rahasia — jangan pernah di-commit. .env.example (tanpa kredensial) tetap disertakan.
+.env
+.env.*
+!.env.example
+
+# Database lokal & data pengguna
+data/*
+!data/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Hasil uji, log, berkas sistem
+test-results/
+playwright-report/
+coverage/
+*.log
+.DS_Store
